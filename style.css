@@ -1,0 +1,199 @@
+:root {
+    /* Colori di marca */
+    --primary-color: #0f766e;
+    --primary-color-dark: #115e59;
+    --accent-color: #f59e0b;
+    --accent-color-dark: #d97706;
+
+    /* Sfondi */
+    --background-color: #f4f1ea;
+    --surface-color: #ffffff;
+    --footer-color: #134e4a;
+
+    /* Testi */
+    --text-color: #1f2937;
+    --text-secondary-color: #5b6472;
+    --text-on-dark: #ffffff;
+}
+
+body {
+    font-family: "Caveat", cursive;
+    font-size: 1.25rem;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+a {
+    color: var(--primary-color);
+}
+
+a:hover {
+    color: var(--primary-color-dark);
+}
+
+.text-muted {
+    color: var(--text-secondary-color) !important;
+}
+
+/* Navbar: trasparente in alto, colorata dopo lo scroll */
+.site-navbar {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    transition: background-color 0.3s, padding 0.3s, box-shadow 0.3s;
+}
+
+.site-navbar.is-scrolled {
+    background-color: var(--primary-color-dark);
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.site-navbar .nav-link.active {
+    color: var(--accent-color);
+}
+
+.site-navbar .navbar-brand,
+.home-header h1 {
+    font-family: "Oswald", sans-serif;
+}
+
+/* Header */
+.page-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-color-dark));
+    color: var(--text-on-dark);
+    padding-top: 9rem;
+    padding-bottom: 5rem;
+}
+
+.page-header--small {
+    padding-top: 6rem;
+    padding-bottom: 2rem;
+}
+
+.home-header {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+}
+
+.home-header h1 {
+    max-width: 850px;
+    margin: 0 auto 1rem;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.home-header .lead {
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+}
+
+.home-eyebrow {
+    margin-bottom: 0.75rem;
+    font-family: "Oswald", sans-serif;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Bottoni */
+.button-accent {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.button-accent:hover {
+    background-color: var(--accent-color-dark);
+    border-color: var(--accent-color-dark);
+    color: var(--text-color);
+}
+
+.button-outline {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.button-outline:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--text-on-dark);
+}
+
+/* Numeri */
+.number {
+    color: var(--primary-color);
+}
+
+/* Recensioni */
+.reviews-section {
+    background-color: var(--surface-color);
+}
+
+.reviews-section blockquote {
+    border-left: 4px solid var(--accent-color);
+    padding-left: 1rem;
+}
+
+/* Card */
+.card {
+    background-color: var(--surface-color);
+    border: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stats-card,
+.review-card {
+    border-radius: 0.75rem;
+}
+
+.price {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* Etichette In vendita / Cerco */
+.label-sell {
+    background-color: var(--primary-color);
+    color: var(--text-on-dark);
+}
+
+.label-seeking {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+/* Campi dei filtri */
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(15, 118, 110, 0.25);
+}
+
+.form-range::-webkit-slider-thumb {
+    background-color: var(--primary-color);
+}
+
+.form-range::-moz-range-thumb {
+    background-color: var(--primary-color);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--footer-color);
+    color: var(--text-on-dark);
+}
+
+.site-footer a {
+    color: var(--text-on-dark);
+}
+
+.site-footer a:hover {
+    color: var(--accent-color);
+}
